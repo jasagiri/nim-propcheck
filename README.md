@@ -22,6 +22,6 @@ test "並べ替えても要素の数は変わらない":
 仕様と設計の理由は `docs/adr/ADR-PCK-0001-property-based-testing.md`。依存は標準ライブラリだけ。
 
 ```
-make test            # 外部仕様テスト
-make spec-coverage   # 仕様 ID ごとのテストの有無 (docs/quality/g1-spec-coverage.md)
+nim test           # 外部仕様テスト
+nim specCoverage   # 仕様 ID ごとのテストの有無 (docs/quality/g1-spec-coverage.md)
 ```

@@ -9,4 +9,4 @@ srcDir        = "src"
 requires "nim >= 2.0.0"
 
 task test, "Run the test suite":
-  exec "make test"
+  exec "nim test"
