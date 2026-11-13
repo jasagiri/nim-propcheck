@@ -23,7 +23,7 @@ task test, "all tests":
   mkDir("bin/tests")
   for t in testFiles("tests/external"):
     echo "== " & t
-    exec "nim c -r --hints:off -o:bin/tests/" & t.extractFilename.changeFileExt("") & " " & t
+    exec "nim c -r --hints:off " & t
 
 # 宣言と食い違う ID があれば非 0 で終わる
 task specCoverage, "G1 spec-coverage table":
