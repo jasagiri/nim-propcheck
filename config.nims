@@ -9,8 +9,8 @@
 
 import std/[os, strutils, algorithm]
 
-# G1 の道具は nim-typeset にあり、引数はリポジトリのルート
-const specCoverageSrc = "../nim-typeset/tests/tools/spec_coverage.nim"
+# G1 の道具は隣の nim-spec-coverage にあり、引数はリポジトリのルート
+const specCoverageSrc = "../nim-spec-coverage/src/spec_coverage.nim"
 
 proc testFiles(dir: string): seq[string] =
   ## dir の test_*.nim を名前の順に。新しいテストのファイルは task を直さずに拾われる
